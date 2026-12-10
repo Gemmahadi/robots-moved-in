@@ -1,0 +1,1 @@
+Build a small program that writes exactly one single-line joke to /output/entry.txt for The Robots Moved In bounty: the rice cooker finishes before its owner knows what to eat — the robots did not take over the kitchen, they just got tired of waiting for them.
